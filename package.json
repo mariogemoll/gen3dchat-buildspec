@@ -1,0 +1,7 @@
+{
+  "name": "gen3dchat-buildspec",
+  "version": "0.1.0",
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
