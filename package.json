@@ -1,7 +1,26 @@
 {
   "name": "gen3dchat-buildspec",
   "version": "0.1.0",
+  "type": "module",
+  "main": "./src/buildspec.ts",
+  "types": "./src/buildspec.ts",
+  "exports": {
+    ".": {
+      "types": "./src/buildspec.ts",
+      "import": "./src/buildspec.ts",
+      "default": "./src/buildspec.ts"
+    },
+    "./converter": {
+      "types": "./src/buildspec-converter.ts",
+      "import": "./src/buildspec-converter.ts",
+      "default": "./src/buildspec-converter.ts"
+    }
+  },
   "devDependencies": {
     "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@jscad/modeling": "^2.12.6",
+    "zod": "^4.1.12"
   }
 }
